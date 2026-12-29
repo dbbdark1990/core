@@ -1,0 +1,8 @@
+{"versie": 1, "tijd": "2030-01-01T12:00:00+00:00", "bron": "https://voorbeeld.invalid/mcp", "opgehaald": "2030-01-01T12:00:00+00:00", "fout": null,
+ "jaren": {"2030": {"dataset": "VOORBEELD", "opgehaald": "2030-01-01T12:00:00+00:00", "live": true,
+   "wet": {"status": "voorbeeld", "er": 11111, "gvs": 22222, "deadline": "2030-12-31", "url": "https://voorbeeld.invalid/wet", "datum": "2030-01-01"},
+   "basispolissen": 1, "pakketten": 0, "zonder_pakketten": ["VOORBEELD"],
+   "laagste_basis": [{"id": "2030-voorbeeld-polis", "naam": "VOORBEELD Polis", "cent": 11111, "url": "https://voorbeeld.invalid/polis"}],
+   "controle": {"gelijk": 1, "verschil": 0, "niet gevonden": 0}, "verschillen": []}},
+ "vastgezet": {"2030": {"begroot": {"basis": 11111, "aanvullend": 0, "eigenrisico": 0, "zelf": null}, "werkelijk": null, "polisId": "2030-voorbeeld-polis", "pakketIds": [], "voorwaarden_bewaard": 0}},
+ "wijzigingen": []}

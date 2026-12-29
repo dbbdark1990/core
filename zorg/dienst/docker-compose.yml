@@ -1,0 +1,12 @@
+services:
+  zorg-dienst:
+    build: .
+    container_name: zorg-dienst
+    restart: unless-stopped
+    network_mode: host        # voor de MQTT-broker op de NAS; opent poort 8791 (API en MCP, alleen lezen)
+    env_file: .env
+    volumes: ["./data:/data"]
+    mem_limit: 384m
+    read_only: true
+    tmpfs: ["/tmp"]
+    logging: {driver: json-file, options: {max-size: "5m", max-file: "2"}}
